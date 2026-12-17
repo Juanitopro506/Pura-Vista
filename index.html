@@ -103,7 +103,7 @@
       <div class="works-grid">
         <div class="works-left">
           <figure class="frame">
-            <img src="StepMax.png" width="1400" height="933" loading="lazy" alt="Anuncio de StepMax Shoes Store">
+            <img src="imagenes/StepMax.png" width="1400" height="933" loading="lazy" alt="Anuncio de StepMax Shoes Store con tenis y el texto Los mejores zapatos en un solo lugar">
             <figcaption><strong>StepMax Shoes Store</strong><span>Anuncio horizontal para tienda de calzado</span></figcaption>
           </figure>
           <div class="box">
@@ -116,7 +116,7 @@
           </div>
         </div>
         <figure class="frame frame-vertical">
-         <img src="UrbanVibe.png" width="764" height="1024" loading="lazy" alt="Anuncio de UrbanVibe Clothing Co.">
+          <img src="imagenes/UrbanVibe.png" width="764" height="1024" loading="lazy" alt="Anuncio de UrbanVibe Clothing Co. con ropa y gorra y el texto Compra ahora">
           <figcaption><strong>UrbanVibe Clothing Co.</strong><span>Anuncio vertical para tienda de ropa</span></figcaption>
         </figure>
       </div>
@@ -223,6 +223,12 @@
           <p>Las personas interesadas podrán conocer tu negocio y comunicarse contigo mediante el enlace de contacto que acordemos.</p>
         </article>
       </div>
+      <div class="business-ads-wrap">
+        <h3 class="business-ads-heading">Negocios que anuncian con nosotros</h3>
+        <div id="business-ads" class="business-ads-grid" aria-live="polite">
+          <p class="ads-loading">Cargando anuncios...</p>
+        </div>
+      </div>
       <div class="cta-band">
         <div>
           <h3>¿Quieres anunciar tu negocio?</h3>
@@ -294,5 +300,6 @@
   <a class="wa-float" id="wa-float" href="#contacto" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
 
   <script src="script.js"></script>
+  <script type="module" src="public-ads.js"></script>
 </body>
 </html>

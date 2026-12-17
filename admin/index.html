@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Administración | Pura Vista</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="admin-shell">
+    <header class="admin-header">
+      <div>
+        <a class="back-link" href="../index.html">← Volver a Pura Vista</a>
+        <h1>Administrar anuncios</h1>
+        <p>Panel privado de Pura Vista</p>
+      </div>
+      <button id="logout-btn" class="button secondary hidden" type="button">Cerrar sesión</button>
+    </header>
+
+    <section id="login-panel" class="panel">
+      <h2>Iniciar sesión</h2>
+      <p>Entra con el correo y la contraseña de tu usuario administrador de Supabase.</p>
+      <form id="login-form">
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" autocomplete="username" required>
+        <label for="password">Contraseña</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button class="button" type="submit">Entrar</button>
+      </form>
+      <p id="login-message" class="status" role="status"></p>
+    </section>
+
+    <section id="app-panel" class="hidden">
+      <section class="panel">
+        <h2 id="form-title">Agregar un anuncio</h2>
+        <form id="ad-form">
+          <input id="ad-id" type="hidden">
+          <label for="ad-name">Nombre del negocio *</label>
+          <input id="ad-name" maxlength="100" required>
+          <label for="ad-description">Descripción</label>
+          <textarea id="ad-description" rows="3" maxlength="500"></textarea>
+          <label for="ad-category">Categoría</label>
+          <input id="ad-category" maxlength="60" placeholder="Ej. Ropa, comida, servicios">
+          <label for="ad-whatsapp">WhatsApp (con código de país)</label>
+          <input id="ad-whatsapp" inputmode="tel" placeholder="50688888888">
+          <label for="ad-image">Foto o logotipo</label>
+          <input id="ad-image" type="file" accept="image/jpeg,image/png,image/webp">
+          <small>Formatos JPG, PNG o WebP. Máximo 5 MB. Si editas sin elegir otra foto, se conserva la actual.</small>
+          <label class="check-row"><input id="ad-published" type="checkbox" checked> Publicado en la página</label>
+          <div class="form-actions">
+            <button class="button" type="submit" id="save-btn">Guardar anuncio</button>
+            <button class="button secondary hidden" type="button" id="cancel-edit">Cancelar edición</button>
+          </div>
+          <p id="form-message" class="status" role="status"></p>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="list-heading">
+          <h2>Anuncios existentes</h2>
+          <button class="button secondary" type="button" id="refresh-btn">Actualizar lista</button>
+        </div>
+        <div id="ads-list"><p>Cargando anuncios...</p></div>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

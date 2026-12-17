@@ -1,0 +1,28 @@
+PURA VISTA — integración de anuncios con Supabase
+
+CONTENIDO
+- index.html, style.css, script.js: página principal actualizada.
+- imagenes/StepMax.png e imagenes/UrbanVibe.png: imágenes del portafolio incluidas.
+- public-ads.js: carga los anuncios publicados desde Supabase.
+- admin/index.html, admin/admin.css, admin/admin.js: panel para iniciar sesión, crear, editar, ocultar, publicar, eliminar anuncios y subir imágenes.
+
+INSTALACIÓN
+1. Haz una copia de seguridad de los archivos actuales del repositorio.
+2. Sube los archivos de la raíz del ZIP a la raíz del repositorio.
+3. Sube las carpetas admin e imagenes completas, conservando sus nombres y ubicación en la raíz del repositorio.
+4. El panel quedará en:
+   https://juanitopro506.github.io/Pura-Vista/admin/
+5. Entra con el correo y la contraseña del usuario administrador de Supabase.
+
+SEGURIDAD
+- Se utiliza la clave publishable de Supabase, diseñada para el navegador.
+- No se incluye service_role ni ninguna clave secreta.
+- La protección depende de las políticas RLS configuradas en Supabase; el panel también comprueba el UID administrador.
+- El bucket anuncios debe permanecer público para mostrar imágenes, con escrituras restringidas por sus políticas de Storage.
+
+NOTAS
+- Imágenes permitidas: JPG, PNG y WebP, máximo 5 MB.
+- Al editar, si no eliges otra imagen, se conserva la existente.
+- Los archivos de imagen nuevos se suben con nombres únicos.
+- Las imágenes del portafolio se cargan desde imagenes/StepMax.png e imagenes/UrbanVibe.png.
+- Prueba en GitHub Pages: inicio de sesión, alta, subida de foto, publicación/ocultación, edición y eliminación.

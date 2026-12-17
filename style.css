@@ -356,3 +356,18 @@ footer .copy { border-top: 1px solid rgba(255, 255, 255, 0.2); padding: 1rem 0 4
   .btn, .service, .price, .sticker, .wa-float, .services .box { transition: none; }
   .panel { animation: none; }
 }
+
+
+/* Anuncios dinámicos de negocios en la sección Publicidad */
+.business-ads-wrap { margin-top: 2.5rem; }
+.business-ads-heading { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 1.2rem; }
+.business-ads-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5rem; }
+.business-ad-card { overflow:hidden; background:#fff; color:var(--ink); border:3px solid var(--ink); border-radius:16px; box-shadow:var(--shadow); }
+.business-ad-image { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; background:var(--mist); }
+.business-ad-body { padding:1.2rem; }
+.business-ad-body h4 { margin:.25rem 0 .5rem; font:800 1.35rem/1.15 var(--font-title); }
+.business-ad-body p { margin:0 0 1rem; }
+.business-ad-category { display:inline-block; padding:.2rem .6rem; border-radius:999px; background:var(--mist); font-size:.85rem; font-weight:700; }
+.business-ad-button { font-size:.95rem; padding:.6rem .9rem; }
+.ads-loading { grid-column:1/-1; padding:1rem; background:rgba(255,255,255,.75); border-radius:10px; }
+@media(max-width:800px) { .business-ads-grid { grid-template-columns:1fr; } }
